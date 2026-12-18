@@ -1,0 +1,44 @@
+{
+  "congelada": {
+    "umbral": 0.5,
+    "exactitud": 0.90625,
+    "precision": 1.0,
+    "recall": 0.75,
+    "especificidad": 1.0,
+    "f1": 0.8571428571428571,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        12,
+        36
+      ]
+    ],
+    "parametros_entrenables": 25
+  },
+  "ajuste_fino": {
+    "umbral": 0.5,
+    "exactitud": 0.9765625,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "especificidad": 1.0,
+    "f1": 0.967741935483871,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        3,
+        45
+      ]
+    ],
+    "parametros_entrenables": 15041
+  }
+}

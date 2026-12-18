@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.zip
+~$*
+.env
+Repositorio-SIAE-DL-3.0-U2/

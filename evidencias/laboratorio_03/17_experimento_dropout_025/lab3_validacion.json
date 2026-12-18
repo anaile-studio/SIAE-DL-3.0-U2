@@ -1,0 +1,62 @@
+{
+  "mlp": {
+    "umbral": 0.5,
+    "exactitud": 0.6484375,
+    "precision": 1.0,
+    "recall": 0.0625,
+    "especificidad": 1.0,
+    "f1": 0.11764705882352941,
+    "roc_auc": 0.8580729166666666,
+    "precision_promedio": 0.8452960544593378,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        45,
+        3
+      ]
+    ]
+  },
+  "cnn": {
+    "umbral": 0.5,
+    "exactitud": 0.9921875,
+    "precision": 1.0,
+    "recall": 0.9791666666666666,
+    "especificidad": 1.0,
+    "f1": 0.9894736842105263,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        1,
+        47
+      ]
+    ]
+  },
+  "cnn_dropout": {
+    "umbral": 0.5,
+    "exactitud": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "especificidad": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        0,
+        48
+      ]
+    ]
+  }
+}

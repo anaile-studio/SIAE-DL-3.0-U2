@@ -1,0 +1,13 @@
+﻿def arquitectura(tipo, dropout=0):
+    entrada = keras.Input(SHAPE)
+    if tipo == "mlp":
+        features = layers.Dense(48, activation="relu")(layers.Flatten()(entrada))
+    else:
+        features = layers.Conv2D(8, 3, padding="same", activation="relu", name="filtro_inicial")(entrada)
+        features = layers.MaxPooling2D()(features)
+        features = layers.Conv2D(16, 3, padding="same", activation="relu", name="filtro_final")(features)
+        features = layers.MaxPooling2D()(features)
+        features = layers.Dense(24, activation="relu", name="representacion")(layers.Flatten()(features))
+    features = layers.Dropout(dropout)(features)
+    output = layers.Dense(1, activation="sigmoid", name="clasificador")(features)
+    return keras.Model(entrada, output)

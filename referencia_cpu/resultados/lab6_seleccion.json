@@ -1,0 +1,21 @@
+{
+  "modelo": "cnn",
+  "umbral": 0.3,
+  "exactitud": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "especificidad": 1.0,
+  "f1": 1.0,
+  "roc_auc": 1.0,
+  "precision_promedio": 1.0,
+  "matriz": [
+    [
+      80,
+      0
+    ],
+    [
+      0,
+      48
+    ]
+  ]
+}

@@ -1,0 +1,737 @@
+[
+  {
+    "modelo": "mlp",
+    "umbral": 0.3,
+    "exactitud": 0.375,
+    "precision": 0.375,
+    "recall": 1.0,
+    "especificidad": 0.0,
+    "f1": 0.5454545454545454,
+    "roc_auc": 0.8580729166666666,
+    "precision_promedio": 0.8452960542237836,
+    "matriz": [
+      [
+        0,
+        80
+      ],
+      [
+        0,
+        48
+      ]
+    ]
+  },
+  {
+    "modelo": "mlp",
+    "umbral": 0.4,
+    "exactitud": 0.75,
+    "precision": 0.6333333333333333,
+    "recall": 0.7916666666666666,
+    "especificidad": 0.725,
+    "f1": 0.7037037037037037,
+    "roc_auc": 0.8580729166666666,
+    "precision_promedio": 0.8452960542237836,
+    "matriz": [
+      [
+        58,
+        22
+      ],
+      [
+        10,
+        38
+      ]
+    ]
+  },
+  {
+    "modelo": "mlp",
+    "umbral": 0.5,
+    "exactitud": 0.6484375,
+    "precision": 1.0,
+    "recall": 0.0625,
+    "especificidad": 1.0,
+    "f1": 0.11764705882352941,
+    "roc_auc": 0.8580729166666666,
+    "precision_promedio": 0.8452960542237836,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        45,
+        3
+      ]
+    ]
+  },
+  {
+    "modelo": "mlp",
+    "umbral": 0.6,
+    "exactitud": 0.625,
+    "precision": 0.0,
+    "recall": 0.0,
+    "especificidad": 1.0,
+    "f1": 0.0,
+    "roc_auc": 0.8580729166666666,
+    "precision_promedio": 0.8452960542237836,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        48,
+        0
+      ]
+    ]
+  },
+  {
+    "modelo": "mlp",
+    "umbral": 0.7,
+    "exactitud": 0.625,
+    "precision": 0.0,
+    "recall": 0.0,
+    "especificidad": 1.0,
+    "f1": 0.0,
+    "roc_auc": 0.8580729166666666,
+    "precision_promedio": 0.8452960542237836,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        48,
+        0
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn",
+    "umbral": 0.3,
+    "exactitud": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "especificidad": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        0,
+        48
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn",
+    "umbral": 0.4,
+    "exactitud": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "especificidad": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        0,
+        48
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn",
+    "umbral": 0.5,
+    "exactitud": 0.9921875,
+    "precision": 1.0,
+    "recall": 0.9791666666666666,
+    "especificidad": 1.0,
+    "f1": 0.9894736842105263,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        1,
+        47
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn",
+    "umbral": 0.6,
+    "exactitud": 0.984375,
+    "precision": 1.0,
+    "recall": 0.9583333333333334,
+    "especificidad": 1.0,
+    "f1": 0.9787234042553191,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        2,
+        46
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn",
+    "umbral": 0.7,
+    "exactitud": 0.9765625,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "especificidad": 1.0,
+    "f1": 0.967741935483871,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        3,
+        45
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn_dropout",
+    "umbral": 0.3,
+    "exactitud": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "especificidad": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        0,
+        48
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn_dropout",
+    "umbral": 0.4,
+    "exactitud": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "especificidad": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        0,
+        48
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn_dropout",
+    "umbral": 0.5,
+    "exactitud": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "especificidad": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        0,
+        48
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn_dropout",
+    "umbral": 0.6,
+    "exactitud": 0.984375,
+    "precision": 1.0,
+    "recall": 0.9583333333333334,
+    "especificidad": 1.0,
+    "f1": 0.9787234042553191,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        2,
+        46
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn_dropout",
+    "umbral": 0.7,
+    "exactitud": 0.984375,
+    "precision": 1.0,
+    "recall": 0.9583333333333334,
+    "especificidad": 1.0,
+    "f1": 0.9787234042553191,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        2,
+        46
+      ]
+    ]
+  },
+  {
+    "modelo": "congelada",
+    "umbral": 0.3,
+    "exactitud": 0.9765625,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "especificidad": 1.0,
+    "f1": 0.967741935483871,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        3,
+        45
+      ]
+    ]
+  },
+  {
+    "modelo": "congelada",
+    "umbral": 0.4,
+    "exactitud": 0.9375,
+    "precision": 1.0,
+    "recall": 0.8333333333333334,
+    "especificidad": 1.0,
+    "f1": 0.9090909090909091,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        8,
+        40
+      ]
+    ]
+  },
+  {
+    "modelo": "congelada",
+    "umbral": 0.5,
+    "exactitud": 0.90625,
+    "precision": 1.0,
+    "recall": 0.75,
+    "especificidad": 1.0,
+    "f1": 0.8571428571428571,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        12,
+        36
+      ]
+    ]
+  },
+  {
+    "modelo": "congelada",
+    "umbral": 0.6,
+    "exactitud": 0.875,
+    "precision": 1.0,
+    "recall": 0.6666666666666666,
+    "especificidad": 1.0,
+    "f1": 0.8,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        16,
+        32
+      ]
+    ]
+  },
+  {
+    "modelo": "congelada",
+    "umbral": 0.7,
+    "exactitud": 0.84375,
+    "precision": 1.0,
+    "recall": 0.5833333333333334,
+    "especificidad": 1.0,
+    "f1": 0.7368421052631579,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        20,
+        28
+      ]
+    ]
+  },
+  {
+    "modelo": "ajuste_fino",
+    "umbral": 0.3,
+    "exactitud": 0.9921875,
+    "precision": 1.0,
+    "recall": 0.9791666666666666,
+    "especificidad": 1.0,
+    "f1": 0.9894736842105263,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        1,
+        47
+      ]
+    ]
+  },
+  {
+    "modelo": "ajuste_fino",
+    "umbral": 0.4,
+    "exactitud": 0.9765625,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "especificidad": 1.0,
+    "f1": 0.967741935483871,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        3,
+        45
+      ]
+    ]
+  },
+  {
+    "modelo": "ajuste_fino",
+    "umbral": 0.5,
+    "exactitud": 0.9765625,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "especificidad": 1.0,
+    "f1": 0.967741935483871,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        3,
+        45
+      ]
+    ]
+  },
+  {
+    "modelo": "ajuste_fino",
+    "umbral": 0.6,
+    "exactitud": 0.96875,
+    "precision": 1.0,
+    "recall": 0.9166666666666666,
+    "especificidad": 1.0,
+    "f1": 0.9565217391304348,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        4,
+        44
+      ]
+    ]
+  },
+  {
+    "modelo": "ajuste_fino",
+    "umbral": 0.7,
+    "exactitud": 0.953125,
+    "precision": 1.0,
+    "recall": 0.875,
+    "especificidad": 1.0,
+    "f1": 0.9333333333333333,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        6,
+        42
+      ]
+    ]
+  },
+  {
+    "modelo": "control_aumento",
+    "umbral": 0.3,
+    "exactitud": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "especificidad": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        0,
+        48
+      ]
+    ]
+  },
+  {
+    "modelo": "control_aumento",
+    "umbral": 0.4,
+    "exactitud": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "especificidad": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        0,
+        48
+      ]
+    ]
+  },
+  {
+    "modelo": "control_aumento",
+    "umbral": 0.5,
+    "exactitud": 0.9921875,
+    "precision": 1.0,
+    "recall": 0.9791666666666666,
+    "especificidad": 1.0,
+    "f1": 0.9894736842105263,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        1,
+        47
+      ]
+    ]
+  },
+  {
+    "modelo": "control_aumento",
+    "umbral": 0.6,
+    "exactitud": 0.984375,
+    "precision": 1.0,
+    "recall": 0.9583333333333334,
+    "especificidad": 1.0,
+    "f1": 0.9787234042553191,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        2,
+        46
+      ]
+    ]
+  },
+  {
+    "modelo": "control_aumento",
+    "umbral": 0.7,
+    "exactitud": 0.9765625,
+    "precision": 1.0,
+    "recall": 0.9375,
+    "especificidad": 1.0,
+    "f1": 0.967741935483871,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        3,
+        45
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn_aumentada",
+    "umbral": 0.3,
+    "exactitud": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "especificidad": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        0,
+        48
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn_aumentada",
+    "umbral": 0.4,
+    "exactitud": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "especificidad": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        0,
+        48
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn_aumentada",
+    "umbral": 0.5,
+    "exactitud": 0.9921875,
+    "precision": 1.0,
+    "recall": 0.9791666666666666,
+    "especificidad": 1.0,
+    "f1": 0.9894736842105263,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        1,
+        47
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn_aumentada",
+    "umbral": 0.6,
+    "exactitud": 0.9921875,
+    "precision": 1.0,
+    "recall": 0.9791666666666666,
+    "especificidad": 1.0,
+    "f1": 0.9894736842105263,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        1,
+        47
+      ]
+    ]
+  },
+  {
+    "modelo": "cnn_aumentada",
+    "umbral": 0.7,
+    "exactitud": 0.9921875,
+    "precision": 1.0,
+    "recall": 0.9791666666666666,
+    "especificidad": 1.0,
+    "f1": 0.9894736842105263,
+    "roc_auc": 1.0,
+    "precision_promedio": 1.0,
+    "matriz": [
+      [
+        80,
+        0
+      ],
+      [
+        1,
+        47
+      ]
+    ]
+  }
+]

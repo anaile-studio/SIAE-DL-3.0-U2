@@ -1,0 +1,7 @@
+Python 3.12.16
+keras==3.16.0
+torch==2.16.0+cpu
+numpy==2.3.5
+scikit-learn==1.8.0
+matplotlib==3.10.8
+Backend Keras: torch. CPU. Semilla: 42. Parámetros CLI por defecto.
